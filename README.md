@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0001-two-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2262-total-appeal-of-a-string) |
 ## String
@@ -38,5 +39,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0001-two-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 <!---LeetCode Topics End-->
