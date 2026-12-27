@@ -13,11 +13,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0392-is-subsequence) |
 | [2262-total-appeal-of-a-string](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
+| [0392-is-subsequence](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0392-is-subsequence) |
 | [2262-total-appeal-of-a-string](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2262-total-appeal-of-a-string) |
 ## Math
 |  |
@@ -65,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0349-intersection-of-two-arrays](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0349-intersection-of-two-arrays) |
+| [0392-is-subsequence](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0392-is-subsequence) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 ## Binary Search
 |  |
