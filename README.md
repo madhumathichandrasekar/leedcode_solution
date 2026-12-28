@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3842-toggle-light-bulbs](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -78,4 +79,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3894-traffic-signal-color) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
