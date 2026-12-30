@@ -8,12 +8,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
 | [0392-is-subsequence](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0392-is-subsequence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2262-total-appeal-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
@@ -51,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
@@ -64,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
