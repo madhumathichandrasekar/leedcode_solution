@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0349-intersection-of-two-arrays) |
 ## Simulation
 |  |
@@ -91,4 +92,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/madhumathichandrasekar/leedcode_solution/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
